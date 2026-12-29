@@ -16,19 +16,15 @@ I am an Odoo Developer and ERP Techno-Functional Consultant with over 4 years of
 **Odoo & ERP:**
 ![Odoo](https://img.shields.io/badge/Odoo-17%20|%2018%20|%2019-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![Owl Framework](https://img.shields.io/badge/Owl-Framework-714B67?style=for-the-badge)
-![QWeb](https://img.shields.io/badge/QWeb-Templates-5C5C5C?style=for-the-badge)
+
 
 **Languages & Web:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **Integrations & Data:**
-![API](https://img.shields.io/badge/XML--RPC%20%7C%20JSON--RPC-APIs-009688?style=for-the-badge)
 ![ZATCA](https://img.shields.io/badge/ZATCA-OAuth%20Integration-1B5E20?style=for-the-badge)
-![Google Data Analytics](https://img.shields.io/badge/Google-Data%20Analytics-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
 ---
 
 ### 💼 Professional Experience
