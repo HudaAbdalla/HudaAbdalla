@@ -48,9 +48,27 @@ I am an Odoo Developer and ERP Techno-Functional Consultant with over 4 years of
 
 1. **`bank_transfer_requests` (Odoo 19 Enterprise)**
    - Custom module for branch-to-headquarter payment requests featuring multi-company security groups and structured approval workflows.
-2. **NGO Project Budgets Customization (Odoo 19 Enterprise)**
-   - Linked project tasks and subtasks with filtered analytic accounts to streamline NGO budget tracking and reporting.
-3. **Field Service Module Customization (Odoo 19)**
+2. **Field Service Module Customization (Odoo 19)**
    - Enhanced Field Service to track products, tools, warehouses, and locations, automatically assigning default items based on maintenance type.
-4. **Employee Contract & Accounting-Project Bridge (Odoo 19)**
-   - Added binary contract attachment fields to employee profiles and bridged Accounting menus and views directly into the Project module
+3. **Employee Contract & Accounting-Project Bridge (Odoo 19)**
+   - Added binary contract attachment fields to employee profiles and bridged Accounting menus and views directly into the Project module.
+4. **Point of Sale Receipt Customization (Odoo 18)**
+   - Customized POS receipts using DOM-level template removal (instead of CSS hiding) for upgrade-safe branding removal and reduced paper width.
+5. **`maintenance_custom_app` (Odoo 17)**
+   - Custom maintenance request module featuring dynamic statusbar transitions and CSV access control lists (ACLs).
+
+---
+
+### 🎓 Education & Certifications
+
+- **B.Sc. in Computer Science & Information Technology** — *Sudan University of Science and Technology* (`2012 – 2016`)
+- **Google Data Analytics Professional Certificate** (`2024`)
+- **Google Data Analytics: Foundations — Data, Data Everywhere**
+- **Learning Python** — *LinkedIn Learning*
+
+---
+
+### 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-abdalla)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HudaAbdalla)
