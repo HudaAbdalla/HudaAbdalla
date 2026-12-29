@@ -37,4 +37,37 @@ I am an Odoo Developer and ERP Techno-Functional Consultant with over 4 years of
   - Designed automated workflows that improved operational efficiency by up to **20%**.
 
 - **Odoo Techno-Functional Engineer & Application Support** | *Appness Technology* (Sudan & Oman) `Jan 2022 – Apr 2023`
-  - Resolved **300+ support tickets** across Sales,
+  - Resolved **300+ support tickets** across Sales, Purchase, HR, Inventory, and Accounting with a **95% satisfaction rate**.
+  - Created user manuals for **10+ modules** and trained **50+ end-users**.
+
+- **Earlier Experience:** Odoo Developer Trainee (*Khartoum*, `2021–2022`), Teaching Assistant (*Sudan University of Science & Technology & Alofoug College*), Android Developer - Java/XML (*Shield Labs*), Network & Technical Support Engineer (*Switch Group*).
+
+---
+
+### 🚀 Featured Odoo Projects & Customizations
+
+1. **`bank_transfer_requests` (Odoo 19 Enterprise)**
+   - Custom module for branch-to-headquarter payment requests featuring multi-company security groups and structured approval workflows.
+2. **Field Service Module Customization (Odoo 19)**
+   - Enhanced Field Service to track products, tools, warehouses, and locations, automatically assigning default items based on maintenance type.
+3. **Employee Contract & Accounting-Project Bridge (Odoo 19)**
+   - Added binary contract attachment fields to employee profiles and bridged Accounting menus and views directly into the Project module.
+4. **Point of Sale Receipt Customization (Odoo 18)**
+   - Customized POS receipts using DOM-level template removal (instead of CSS hiding) for upgrade-safe branding removal and reduced paper width.
+5. **`maintenance_custom_app` (Odoo 17)**
+   - Custom maintenance request module featuring dynamic statusbar transitions and CSV access control lists (ACLs).
+
+---
+
+### 🎓 Education & Certifications
+
+- **B.Sc. in Computer Science & Information Technology** — *Sudan University of Science and Technology* (`2012 – 2016`)
+- **Odoo 19 Certificate** — *Odoo*
+- **Learning Python** — *LinkedIn Learning*
+
+---
+
+### 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-abdalla)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HudaAbdalla)
